@@ -249,7 +249,10 @@ footer {
 
     table {
         min-width: 650px;
+<<<<<<< HEAD
         
+=======
+>>>>>>> 8434375f82b556d08e079d2ca83f1037fbb903d7
     }
 
     .box {
@@ -257,6 +260,7 @@ footer {
         padding: 25px;
     }
 }
+<<<<<<< HEAD
 
 #jobs {
   padding top: 50px; 
@@ -366,3 +370,5 @@ footer {
         flex-basis: 100%;
     }
 }
+=======
+>>>>>>> 8434375f82b556d08e079d2ca83f1037fbb903d7
