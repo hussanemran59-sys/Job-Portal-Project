@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Jobs - Sylhet Job</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Sylhet Job</h1>
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="find-jobs.html" class="active">Find Jobs</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+        </nav>
+    </header>
+
+    <main class="find-jobs">
+        <h2>Find Jobs in Sylhet</h2>
+
+        <form class="job-search" action="find-jobs.html" method="get">
+            <input type="search" name="keyword" placeholder="Job title or keyword" aria-label="Job title or keyword">
+            <input type="text" name="location" placeholder="Location" aria-label="Location">
+            <button type="submit">Search</button>
+        </form>
+
+        <div class="find-layout">
+            <aside class="job-filters">
+                <h3>Job type</h3>
+                <label><input type="checkbox"> Full-time</label>
+                <label><input type="checkbox"> Part-time</label>
+                <label><input type="checkbox"> Internship</label>
+                <p>Browse sample opportunities around Sylhet.</p>
+            </aside>
+
+            <section class="job-results">
+                <h3>Latest jobs <span>3 sample listings</span></h3>
+
+                <article class="job-card">
+                    <h4>Junior Web Developer</h4>
+                    <p>Sylhet Tech Ltd. · Sylhet · ৳25,000–৳35,000/month</p>
+                    <a href="login.html">Login to apply</a>
+                </article>
+
+                <article class="job-card">
+                    <h4>Accounts Assistant</h4>
+                    <p>Surma Traders · Zindabazar · ৳22,000–৳28,000/month</p>
+                    <a href="login.html">Login to apply</a>
+                </article>
+
+                <article class="job-card">
+                    <h4>Sales Executive</h4>
+                    <p>Habiganj Group · Habiganj · ৳24,000/month + commission</p>
+                    <a href="login.html">Login to apply</a>
+                </article>
+            </section>
+        </div>
+    </main>
+</body>
+</html>
